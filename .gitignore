@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+output/
+save pc/
+saves ps5/
+
+# Saves e exportações pessoais
+*.bin
+*.sav
+*.save
+*.sfo
+keystone
+sdimg*/
+**/sce_sys/
