@@ -1,5 +1,7 @@
 # Conversor de save do Digimon Story: Time Stranger — PS5 para PC
 
+[![CI](https://github.com/mateusgiordani/digimon-time-stranger-ps5-to-pc-save-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/mateusgiordani/digimon-time-stranger-ps5-to-pc-save-converter/actions/workflows/ci.yml)
+
 Converte o `gamedata.bin` **já descriptografado** da versão de PS5 de Digimon Story: Time Stranger para os arquivos de save usados pela versão de PC.
 
 > [!IMPORTANT]
@@ -21,7 +23,7 @@ Os detalhes técnicos e as evidências da engenharia reversa estão em [ANALYSIS
 
 - Conversão estrutural: implementada.
 - Validação criptográfica de ida e volta: aprovada.
-- Testes automatizados: aprovados.
+- Testes automatizados: [aprovados na CI](https://github.com/mateusgiordani/digimon-time-stranger-ps5-to-pc-save-converter/actions/workflows/ci.yml).
 - Validação dentro do jogo: deve ser feita pelo usuário em um slot descartável antes de substituir saves importantes.
 
 ## Formatos e criptografias
@@ -175,7 +177,7 @@ O programa não grava diretamente na pasta do jogo para reduzir o risco de perda
 
 ## Testes
 
-Instale o `pytest` e execute:
+A CI do GitHub Actions roda os mesmos testes a cada push e pull request (badge no topo). Para rodar localmente, instale o `pytest` e execute:
 
 ```powershell
 python -m pytest
